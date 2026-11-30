@@ -16,11 +16,11 @@
 
 ## §2 JTBD và bốn lực
 
-**Nhóm người dùng cụ thể: **Sinh viên làm slide thuyết trình nhóm
+**Nhóm người dùng cụ thể:** Sinh viên làm slide thuyết trình nhóm
 
 **JTBD chính:** Khi nhóm tôi có bài thuyết trình cần present vào sang mai nhưng nội dung mới xong tối nay, tôi muốn có một bộ slide nhìn chỉn chu, thẩm mỹ ngay mà không phải tự dàn từng trang, để kịp nộp bài mà không bị trừ điểm trình bày.
 
-**Trước đây người dùng làm việc này bằng cách nào: **Tự làm trên PowerPoint hoặc Google Slides, tự tạo từng slide một thủ công hoặc chỉ có theme template rồi vẫn phải chỉnh tay từng element một.
+**Trước đây người dùng làm việc này bằng cách nào:** Tự làm trên PowerPoint hoặc Google Slides, tự tạo từng slide một thủ công hoặc chỉ có theme template rồi vẫn phải chỉnh tay từng element một.
 
 | Lực | Nội dung | Bằng chứng / link |
 | --- | --- | --- |
